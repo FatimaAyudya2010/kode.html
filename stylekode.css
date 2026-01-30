@@ -1,0 +1,44 @@
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(218, 242, 253);
+    margin: 20px;
+}
+
+#title {
+    color: #56789c;
+    text-align: center;
+}
+
+.intro {
+    font-size: 18px;
+    color: #56789c;
+}
+
+p {
+    color: #56789c;
+    line-height: 1.6;
+}
+
+.red {
+    color: rgb(182, 14, 132);
+    font-weight: bold;
+}
+
+.brown {
+    color: #59569c;
+    font-style: italic;
+}
+
+.yellow {
+    background-color: #80a1c5;
+    padding: 5px;
+}
+
+.content p {
+    color: #3169a4;
+    font-weight: bold;
+}
+.content article p {
+    color: rgb(218, 242, 253);
+    font-weight: bold;
+}
